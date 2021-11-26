@@ -3,4 +3,5 @@
  https://radnae.github.io/IP/lab2rad/aboutme.html
 ## лабораторная 3 крабы
  https://radnae.github.io/IP/lab2rad/journal.html
-
+## лабораторная 36
+ https://radnae.github.io/IP/lec34/index.html
