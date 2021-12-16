@@ -6,4 +6,4 @@
 ## лабораторная 36
  https://radnae.github.io/IP/lec34/index.html
 ## лабораторная финал 
- https://radnae.github.io/IP/lec37/index.html
+ https://radnae.github.io/IP/before_29/index.html
